@@ -114,13 +114,6 @@ export default function Accueil() {
             </div>
           </div>
           <div>
-            <span className="ref">Avancement</span>
-            <div className="valeur">
-              {av ? (av.demarre ? `Semaine ${Math.min(av.semaine, 26)} / 26` : `Lancement le ${dateCourte(av.debut)}`) : '—'}
-              <div className="progression" aria-hidden="true"><span style={{ width: `${av?.pct ?? 0}%` }} /></div>
-            </div>
-          </div>
-          <div>
             <span className="ref">Prochaine étape</span>
             <div className="valeur" style={{ fontSize: '1rem' }}>
               {prochain ? <>{prochain.titre}<small>{dateHeure(prochain.date_prevue)}</small></> : <>À annoncer<small>Suivez les actualités</small></>}

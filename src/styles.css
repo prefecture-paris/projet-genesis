@@ -319,7 +319,7 @@ button.carte { font: inherit; text-align: left; cursor: pointer; }
 @keyframes respiration { 50% { opacity: .55; } }
 
 .statut-campagne {
-  display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); border: 1px solid var(--ligne); border-radius: var(--rayon-l);
+  display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); border: 1px solid var(--ligne); border-radius: var(--rayon-l);
   background: rgba(10,19,36,.85); backdrop-filter: blur(8px); overflow: hidden; margin-top: -56px; position: relative; z-index: 3;
   box-shadow: var(--ombre);
 }
@@ -566,9 +566,9 @@ details.question .reponse { padding: 0 20px 18px; color: var(--texte-2); }
 }
 @media (max-width: 900px) {
   .grille-3, .grille-2-1 { grid-template-columns: minmax(0,1fr); }
-  .statut-campagne { grid-template-columns: repeat(2, minmax(0,1fr)); }
-  .statut-campagne > div:nth-child(2) { border-right: 0; }
-  .statut-campagne > div:nth-child(-n+2) { border-bottom: 1px solid var(--ligne); }
+  .statut-campagne { grid-template-columns: minmax(0,1fr); }
+  .statut-campagne > div { border-right: 0 !important; border-bottom: 1px solid var(--ligne); }
+  .statut-campagne > div:last-child { border-bottom: 0; }
   .staff-cadre { grid-template-columns: minmax(0,1fr); }
   .staff-nav { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--ligne); display: flex; overflow-x: auto; padding: 10px; gap: 4px; }
   .staff-nav .titre-groupe { display: none; }
