@@ -1,0 +1,280 @@
+{
+  "_lisezmoi": "Contenu du site. Modifiez ce fichier puis validez (commit) : le site se republie automatiquement. Attention : le site et le dépôt sont publics.",
+  "phases": [
+    {
+      "numero": 1,
+      "titre": "Les premiers signes",
+      "periode": "Semaines 1 à 3",
+      "date_debut": "2026-12-01",
+      "date_fin": "2026-12-21",
+      "objectif": "Installer une inquiétude diffuse dans la ville et lancer les premières investigations sans désigner de coupable.",
+      "contexte": "Des inscriptions énigmatiques apparaissent sur plusieurs bâtiments publics. Des citoyens reçoivent des messages anonymes évoquant « une vérité enterrée ». Aucun lien n'est encore établi entre ces faits.",
+      "services": [
+        "Police",
+        "BCSO",
+        "Services d'enquête",
+        "Médias",
+        "Civils et entreprises"
+      ],
+      "evenements_prevus": "Graffitis « L'HORIZON APPROCHE » sur des bâtiments publics\nMessages anonymes envoyés à des habitants et à des rédactions\nPremières plaintes pour dégradations et harcèlement\nOuverture d'une enquête préliminaire",
+      "elements_publics": "Plusieurs graffitis identiques ont été signalés. La police a ouvert une enquête pour dégradations. Des messages anonymes circulent.",
+      "statut": "en_cours"
+    },
+    {
+      "numero": 2,
+      "titre": "L'affaire prend forme",
+      "periode": "Semaines 4 à 6",
+      "date_debut": "2026-12-22",
+      "date_fin": "2027-01-11",
+      "objectif": "Faire basculer l'affaire de la simple dégradation vers une menace organisée et identifiable.",
+      "contexte": "Des vols ciblés visent du matériel technique et des archives. Un chercheur de Humane Labs est enlevé. Le Dernier Horizon revendique publiquement son existence.",
+      "services": [
+        "Police",
+        "BCSO",
+        "Services d'enquête",
+        "RAID et unités spécialisées",
+        "Médias",
+        "Justice"
+      ],
+      "evenements_prevus": "Vols scénarisés de matériel et de documents\nEnlèvement du Dr Alexandre Vasseur\nPremière revendication du Dernier Horizon\nOuverture d'une information judiciaire",
+      "elements_publics": "À venir.",
+      "statut": "a_venir"
+    },
+    {
+      "numero": 3,
+      "titre": "Les archives oubliées",
+      "periode": "Semaines 7 à 9",
+      "date_debut": "2027-01-12",
+      "date_fin": "2027-02-01",
+      "objectif": "Relier le Dernier Horizon à un passé que certains auraient voulu effacer.",
+      "contexte": "Les enquêteurs remontent la piste de documents anciens et d'une installation de recherche abandonnée. Un nom refait surface : Gabriel Morel.",
+      "services": [
+        "Services d'enquête",
+        "Justice",
+        "Médias",
+        "Préfecture",
+        "Civils et entreprises"
+      ],
+      "evenements_prevus": "Découverte de documents liés au programme GENESIS\nExploration d'une ancienne installation de recherche\nApparition du nom de Gabriel Morel",
+      "elements_publics": "À venir.",
+      "statut": "a_venir"
+    },
+    {
+      "numero": 4,
+      "titre": "La crise Humane Labs",
+      "periode": "Semaines 10 à 12",
+      "date_debut": "2027-02-02",
+      "date_fin": "2027-02-22",
+      "objectif": "Porter la tension à son maximum et préparer l'événement majeur Horizon Zéro.",
+      "contexte": "Une intrusion vise Humane Labs. La situation dégénère en crise : périmètres, négociations, mobilisation de l'ensemble des services.",
+      "services": [
+        "Police",
+        "BCSO",
+        "RAID et unités spécialisées",
+        "BSPP",
+        "SAMU",
+        "SMUR",
+        "EMS",
+        "Préfecture",
+        "Gouvernement",
+        "Médias"
+      ],
+      "evenements_prevus": "Intrusion scénarisée à Humane Labs\nSituation de crise et négociations\nSoirée « Horizon Zéro » : explosion cinématique, alerte SAIP fictive, brouillard visuel",
+      "elements_publics": "À venir.",
+      "statut": "a_venir"
+    },
+    {
+      "numero": 5,
+      "titre": "La ville sous tension",
+      "periode": "Mois 4 et 5",
+      "date_debut": "2027-02-23",
+      "date_fin": "2027-04-30",
+      "objectif": "Faire vivre les conséquences politiques, judiciaires, économiques et humaines de la crise.",
+      "contexte": "Le scandale éclate au grand jour. Les institutions sont mises en cause et doivent rendre des comptes. La ville cherche à se relever.",
+      "services": [
+        "Préfecture",
+        "Gouvernement",
+        "Justice",
+        "Services administratifs",
+        "Médias",
+        "Civils et entreprises",
+        "Services d'enquête"
+      ],
+      "evenements_prevus": "Scandale public et pression médiatique\nEnquête administrative\nEnquête judiciaire et auditions\nConséquences institutionnelles",
+      "elements_publics": "À venir.",
+      "statut": "a_venir"
+    },
+    {
+      "numero": 6,
+      "titre": "Le véritable horizon",
+      "periode": "Mois 6",
+      "date_debut": "2027-05-01",
+      "date_fin": "2027-05-31",
+      "objectif": "Conclure la campagne : révélations finales, responsabilités établies, nouvel équilibre pour la ville.",
+      "contexte": "Toutes les pistes convergent. Les responsables sont identifiés et la vérité, quelle qu'elle soit, doit être affrontée.",
+      "services": [
+        "Tous les services"
+      ],
+      "evenements_prevus": "Révélations finales\nIdentification des responsables\nConclusion de la campagne",
+      "elements_publics": "À venir.",
+      "statut": "a_venir"
+    }
+  ],
+  "lore": [
+    {
+      "ordre": 10,
+      "periode": "Années 2000",
+      "categorie": "contexte",
+      "titre": "Humane Labs, fleuron de la recherche",
+      "contenu": "Humane Labs & Research est un laboratoire privé installé en périphérie de la ville. Officiellement spécialisé dans la recherche biomédicale et les technologies de protection des populations, il travaille régulièrement avec les pouvoirs publics. Son image est celle d'une institution sérieuse, discrète et respectée."
+    },
+    {
+      "ordre": 20,
+      "periode": "2008 – 2011",
+      "categorie": "contexte",
+      "titre": "Le programme GENESIS",
+      "contenu": "GENESIS était un programme de recherche mené par Humane Labs sur la modélisation et la dispersion d'aérosols dans un environnement urbain, présenté comme un outil de préparation aux crises. Une équipe réduite de scientifiques y était affectée. Le programme a été clôturé de manière anticipée, sans communication particulière."
+    },
+    {
+      "ordre": 30,
+      "periode": "2011",
+      "categorie": "contexte",
+      "titre": "L'incident dont personne ne parle",
+      "contenu": "Selon la version officielle, un « incident technique sans conséquence » a entraîné la fermeture d'une annexe de recherche de Humane Labs. Le site a été condamné, le personnel réaffecté ou licencié. Quelques articles de l'époque évoquaient des riverains incommodés et des témoignages contradictoires, rapidement oubliés."
+    },
+    {
+      "ordre": 40,
+      "periode": "Aujourd'hui",
+      "categorie": "recit",
+      "titre": "L'apparition du Dernier Horizon",
+      "contenu": "Une organisation clandestine se faisant appeler « Le Dernier Horizon » se manifeste. Elle affirme que des institutions ont menti, couvert des abus et sacrifié des vies au nom de la sécurité. Elle ne revendique ni argent ni territoire : elle exige la vérité, et se dit prête à faire tomber ceux qui la cachent."
+    },
+    {
+      "ordre": 50,
+      "periode": "Revendications",
+      "categorie": "recit",
+      "titre": "Ce que réclame l'organisation",
+      "contenu": "Dans ses messages, le Dernier Horizon exige la publication intégrale des archives GENESIS, la reconnaissance des victimes de 2011 et la démission des responsables qu'il estime coupables. Ses méthodes, elles, relèvent clairement de l'illégalité : intimidations, vols, enlèvement."
+    },
+    {
+      "ordre": 60,
+      "periode": "Phases 1 et 2",
+      "categorie": "recit",
+      "titre": "Les premiers événements",
+      "contenu": "Graffitis, messages anonymes, vols ciblés : les premiers signes semblent anodins avant de dessiner une stratégie. L'enlèvement d'un chercheur de Humane Labs, le Dr Alexandre Vasseur, transforme l'affaire en dossier prioritaire."
+    },
+    {
+      "ordre": 70,
+      "periode": "Phases 3 et 4",
+      "categorie": "recit",
+      "titre": "La montée de la crise",
+      "contenu": "Les archives oubliées refont surface et avec elles un nom : Gabriel Morel. La pression monte jusqu'à une intrusion à Humane Labs, point de bascule vers une crise majeure qui mobilise l'ensemble des services de la ville."
+    },
+    {
+      "ordre": 80,
+      "periode": "Phase 4 — soirée Horizon Zéro",
+      "categorie": "recit",
+      "titre": "L'opération finale",
+      "contenu": "Une soirée de crise de grande ampleur : explosion cinématique, alerte SAIP fictive, brouillard visuel sur une partie de la ville et activation d'une cellule ORSEC RP. Ce qui se passera ensuite dépendra des choix des joueurs."
+    }
+  ],
+  "personnages": [
+    {
+      "ordre": 10,
+      "nom": "Gabriel Morel",
+      "titre": "Ancien responsable scientifique du programme GENESIS",
+      "affiliation": "Le Dernier Horizon (présumé)",
+      "role_scenario": "Antagoniste présumé — fondateur supposé du Dernier Horizon",
+      "statut": "Introuvable",
+      "description": "Ancien responsable scientifique associé à GENESIS, Gabriel Morel a quitté Humane Labs peu après la clôture du programme. Depuis, sa trace se perd. Son nom circule désormais dans les milieux qui s'intéressent au Dernier Horizon.",
+      "est_personnage_joueur": false,
+      "avertissement": null
+    },
+    {
+      "ordre": 20,
+      "nom": "Dr Alexandre Vasseur",
+      "titre": "Chercheur à Humane Labs",
+      "affiliation": "Humane Labs & Research",
+      "role_scenario": "Ancien membre du programme GENESIS",
+      "statut": "Libre",
+      "description": "Chercheur reconnu de Humane Labs, Alexandre Vasseur a fait partie de l'équipe GENESIS en début de carrière. Il découvrira l'existence du Dernier Horizon au moment de son enlèvement.",
+      "est_personnage_joueur": true,
+      "avertissement": "Personnage joueur. Alexandre reste entièrement libre de ses décisions, de ses alliances et de ses réactions. Le staff ne lui impose aucun comportement : le scénario s'adapte à lui, pas l'inverse."
+    },
+    {
+      "ordre": 30,
+      "nom": "« Le Messager »",
+      "titre": "Voix publique du Dernier Horizon",
+      "affiliation": "Le Dernier Horizon",
+      "role_scenario": "Porte-parole anonyme de l'organisation (PNJ staff)",
+      "statut": "Non identifié",
+      "description": "Voix modifiée, visage masqué : le Messager signe les communications de l'organisation. Personne ne sait s'il s'agit d'une seule personne.",
+      "est_personnage_joueur": false,
+      "avertissement": null
+    }
+  ],
+  "evenements": [
+    {
+      "cle": "horizon-zero",
+      "titre": "Soirée Horizon Zéro",
+      "description": "Événement majeur de la campagne : intrusion à Humane Labs, explosion cinématique, alerte SAIP fictive et brouillard visuel.",
+      "date_prevue": "2027-02-20T20:00:00+01:00",
+      "lieu": "Humane Labs et secteur nord de la ville",
+      "services": [
+        "Tous les services"
+      ],
+      "responsables": "Direction scénario",
+      "consignes": "Respecter les périmètres. Suivre les communications officielles. Laisser les secours intervenir.",
+      "phase_numero": 4,
+      "statut": "planifie"
+    },
+    {
+      "cle": null,
+      "titre": "Point presse de la préfecture RP",
+      "description": "Premier point presse sur la série de dégradations et de messages anonymes.",
+      "date_prevue": "2026-12-12T21:00:00+01:00",
+      "lieu": "Préfecture RP — salle de presse",
+      "services": [
+        "Préfecture",
+        "Médias",
+        "Police"
+      ],
+      "responsables": "Préfecture RP",
+      "consignes": "Accréditation presse auprès de la préfecture RP.",
+      "phase_numero": 1,
+      "statut": "planifie"
+    }
+  ],
+  "communiques": [
+    {
+      "reference": "OHZ-INFO-001",
+      "titre": "Lancement de l'Opération Horizon Zéro",
+      "chapo": "Une campagne narrative de six mois commence sur Grand Paris RP. Tous les services sont invités à y prendre part.",
+      "contenu": "L'équipe staff de Grand Paris RP lance « Opération Horizon Zéro », une intrigue évolutive prévue sur environ six mois.\n\nLa campagne concerne l'ensemble de la ville : forces de l'ordre, secours, institutions, médias, civils et entreprises. Chaque joueur peut y participer à son niveau, sans obligation.\n\nConsultez la page « Je découvre le projet » pour comprendre l'histoire en deux minutes, et contactez le staff sur Discord pour être impliqué plus directement.",
+      "categorie": "prochaine_etape",
+      "emetteur": "Staff Grand Paris RP",
+      "epingle": true,
+      "publie_le": "2026-12-01T18:00:00+01:00"
+    },
+    {
+      "reference": "PP-RP-2026-014",
+      "titre": "Dégradations en série : la préfecture RP appelle au calme",
+      "chapo": "Plusieurs inscriptions identiques ont été relevées sur des bâtiments publics.",
+      "contenu": "Plusieurs inscriptions portant la mention « L'HORIZON APPROCHE » ont été constatées sur des bâtiments publics ces derniers jours.\n\nUne enquête a été ouverte. La préfecture RP invite les habitants à signaler toute inscription similaire aux services de police et à ne pas relayer de rumeurs non vérifiées.",
+      "categorie": "prefecture",
+      "emetteur": "Préfecture RP",
+      "epingle": false,
+      "publie_le": "2026-12-05T19:30:00+01:00"
+    },
+    {
+      "reference": "DH-001",
+      "titre": "« Vous avez oublié. Nous, non. »",
+      "chapo": "Message anonyme reçu par plusieurs rédactions.",
+      "contenu": "« Ils vous ont dit que c'était un incident. Ils vous ont dit que personne n'avait souffert. Ils vous ont menti.\n\nL'horizon approche. Le dernier. »\n\n— Message transmis anonymement à plusieurs rédactions de la ville. Authenticité non vérifiée.",
+      "categorie": "dernier_horizon",
+      "emetteur": "Source anonyme",
+      "epingle": false,
+      "publie_le": "2026-12-07T22:10:00+01:00"
+    }
+  ]
+}
