@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router';
 import { UserRound } from 'lucide-react';
 import { getPersonnages, useDonnees } from '../lib/api';
 import { Chargement, Encadre, Erreur, initiales, Modale, PageTitre, Paragraphes, Reveler, Vide } from '../components/ui';
@@ -59,7 +60,7 @@ export default function Personnages() {
           </div>
           <div style={{ marginTop: 28 }}>
             <Encadre titre="Personnages joueurs">
-              Certains personnages majeurs sont incarnés par des joueurs. Ils restent entièrement libres de leurs décisions : le scénario s'adapte à eux.
+              Certains personnages majeurs sont incarnés par des joueurs. Ils restent entièrement libres de leurs décisions : le scénario s'adapte à eux. Voir aussi <Link to="/enlevement">le dossier de l'enlèvement</Link>.
             </Encadre>
           </div>
         </div>

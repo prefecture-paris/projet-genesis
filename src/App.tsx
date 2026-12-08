@@ -7,6 +7,7 @@ import Histoire from './pages/Histoire';
 import Acteurs, { FicheActeur } from './pages/Acteurs';
 import Phases from './pages/Phases';
 import Personnages from './pages/Personnages';
+import Enlevement from './pages/Enlevement';
 import Participer from './pages/Participer';
 import OperationFinale from './pages/OperationFinale';
 import Actualites, { Article } from './pages/Actualites';
@@ -28,6 +29,7 @@ export default function App() {
               <Route path="phases" element={<Phases />} />
               <Route path="phases/:numero" element={<Phases />} />
               <Route path="personnages" element={<Personnages />} />
+              <Route path="enlevement" element={<Enlevement />} />
               <Route path="participer" element={<Participer />} />
               <Route path="operation-finale" element={<OperationFinale />} />
               <Route path="actualites" element={<Actualites />} />

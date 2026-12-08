@@ -202,6 +202,17 @@
       "avertissement": "Personnage joueur. Alexandre reste entièrement libre de ses décisions, de ses alliances et de ses réactions. Le staff ne lui impose aucun comportement : le scénario s'adapte à lui, pas l'inverse."
     },
     {
+      "ordre": 25,
+      "nom": "Dr Hélène Carrel",
+      "titre": "Directrice générale de Humane Labs",
+      "affiliation": "Humane Labs & Research",
+      "role_scenario": "Garante de l'image du laboratoire — PNJ",
+      "statut": "En poste",
+      "description": "À la tête de Humane Labs depuis 2012, Hélène Carrel a reconstruit la réputation du laboratoire après la fermeture de l'annexe. Elle défend la version officielle de l'incident de 2011 et coopère avec les autorités… dans la limite de ce qu'elle juge bon pour l'entreprise.",
+      "est_personnage_joueur": false,
+      "avertissement": null
+    },
+    {
       "ordre": 30,
       "nom": "« Le Messager »",
       "titre": "Voix publique du Dernier Horizon",
@@ -211,6 +222,28 @@
       "description": "Voix modifiée, visage masqué : le Messager signe les communications de l'organisation. Personne ne sait s'il s'agit d'une seule personne.",
       "est_personnage_joueur": false,
       "avertissement": null
+    },
+    {
+      "ordre": 40,
+      "nom": "Inès Kader",
+      "titre": "Ancienne technicienne du programme GENESIS",
+      "affiliation": "Aucune (ex-Humane Labs)",
+      "role_scenario": "Témoin clé de la phase 3 — PNJ",
+      "statut": "Discrète",
+      "description": "Licenciée après la fermeture de l'annexe en 2011, Inès Kader vit depuis loin de la recherche. Elle fait partie des rares personnes à avoir côtoyé Gabriel Morel au quotidien. Elle n'acceptera de parler qu'à quelqu'un en qui elle a confiance.",
+      "est_personnage_joueur": false,
+      "avertissement": "Introduite en jeu à partir de la phase 3 : ne pas la faire intervenir avant."
+    },
+    {
+      "ordre": 50,
+      "nom": "Les cellules du Dernier Horizon",
+      "titre": "Membres de terrain de l'organisation",
+      "affiliation": "Le Dernier Horizon",
+      "role_scenario": "Exécutants des actions (vols, messages, enlèvement)",
+      "statut": "Actifs",
+      "description": "Petits groupes cloisonnés qui mènent les actions de l'organisation. Chaque membre n'en sait que le strict nécessaire. Ils peuvent être incarnés par des PNJ du staff ou par des joueurs criminels encadrés.",
+      "est_personnage_joueur": false,
+      "avertissement": "Rôles ouverts aux joueurs criminels, uniquement sous encadrement du staff (brief et débrief à chaque action)."
     }
   ],
   "evenements": [
@@ -276,5 +309,86 @@
       "epingle": false,
       "publie_le": "2026-12-07T22:10:00+01:00"
     }
-  ]
+  ],
+  "enlevement": {
+    "resume": "Pendant la phase 2, le Dr Alexandre Vasseur, chercheur de Humane Labs et ancien membre du programme GENESIS, est enlevé par le Dernier Horizon. C'est le moment où l'affaire bascule : la ville comprend qu'elle n'a pas affaire à de simples vandales, et Alexandre découvre l'existence de l'organisation.",
+    "periode": "Phase 2 — semaines 4 à 6",
+    "objectifs": [
+      "Faire passer l'affaire du statut de dégradations à celui de menace organisée",
+      "Révéler l'existence du Dernier Horizon à Alexandre et à la ville",
+      "Lancer une enquête prioritaire mobilisant police, PJ RP et unités spécialisées",
+      "Ouvrir le lien entre l'organisation et le programme GENESIS"
+    ],
+    "deroule": [
+      {
+        "etape": "Avant",
+        "titre": "Repérages",
+        "detail": "Les cellules du Dernier Horizon observent les habitudes d'Alexandre. Des indices discrets peuvent être laissés (véhicule suspect, témoin)."
+      },
+      {
+        "etape": "Jour J",
+        "titre": "L'enlèvement",
+        "detail": "Action encadrée par le staff, à un moment convenu à l'avance avec le joueur d'Alexandre. Pas de violence gratuite ni de blessure grave imposée."
+      },
+      {
+        "etape": "Jour J",
+        "titre": "Alerte et premières constatations",
+        "detail": "Signalement de la disparition (témoin, proche, collègue de Humane Labs). La police ouvre une enquête pour enlèvement."
+      },
+      {
+        "etape": "Captivité",
+        "titre": "La rencontre avec l'organisation",
+        "detail": "Alexandre découvre qui le retient et ce que le Dernier Horizon lui reproche. Il réagit librement : coopérer, refuser, négocier, ruser…"
+      },
+      {
+        "etape": "J+1 à J+3",
+        "titre": "Première revendication",
+        "detail": "Le Dernier Horizon revendique publiquement l'enlèvement et ses exigences (archives GENESIS, reconnaissance des victimes)."
+      },
+      {
+        "etape": "Issue",
+        "titre": "Libération, évasion ou intervention",
+        "detail": "L'issue dépend des joueurs : enquête aboutie, négociation, intervention des unités spécialisées, évasion… ou choix d'Alexandre lui-même."
+      }
+    ],
+    "services": [
+      {
+        "nom": "Police et BCSO",
+        "role": "Constatations, recherche de témoins, bouclage, patrouilles."
+      },
+      {
+        "nom": "Services d'enquête",
+        "role": "Enquête pour enlèvement, exploitation des indices, auditions des collègues de Humane Labs."
+      },
+      {
+        "nom": "RAID et unités spécialisées",
+        "role": "Négociation et intervention si le lieu de détention est localisé."
+      },
+      {
+        "nom": "Justice",
+        "role": "Ouverture de l'information judiciaire, mandats."
+      },
+      {
+        "nom": "Médias",
+        "role": "Couverture de la disparition, réception de la revendication."
+      },
+      {
+        "nom": "Humane Labs",
+        "role": "Réaction de la direction (Dr Hélène Carrel), communication de crise."
+      }
+    ],
+    "regles": [
+      "Alexandre est un personnage joueur : il reste libre de ses décisions, de ses alliances et de ses réactions. Le staff ne lui impose aucun comportement.",
+      "Le moment et les modalités de l'enlèvement sont convenus à l'avance avec le joueur qui l'incarne.",
+      "Aucune blessure grave, aucune mort et aucune séquestration prolongée sans accord du joueur.",
+      "Les ravisseurs (PNJ ou joueurs criminels) agissent uniquement selon le brief du staff.",
+      "La captivité doit rester jouable : Alexandre doit pouvoir interagir et faire des choix.",
+      "Les informations sur l'organisation qu'Alexandre apprend en captivité sont définies par le staff."
+    ],
+    "suites": [
+      "Alexandre peut devenir allié, adversaire, témoin ou intermédiaire : toutes les issues sont prévues",
+      "Ses déclarations alimentent l'enquête et la couverture médiatique",
+      "Le nom de GENESIS commence à circuler publiquement, préparant la phase 3"
+    ]
+  }
 }

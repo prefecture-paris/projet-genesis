@@ -6,11 +6,11 @@ import { getCommuniques, useDonnees } from '../lib/api';
 import { dateHeure } from '../lib/format';
 
 export const NAVIGATION = [
-  { to: '/decouvrir', libelle: 'Je découvre' },
   { to: '/histoire', libelle: "L'histoire" },
   { to: '/phases', libelle: 'Les phases' },
   { to: '/acteurs', libelle: 'Les acteurs' },
   { to: '/personnages', libelle: 'Personnages' },
+  { to: '/enlevement', libelle: "L'enlèvement" },
   { to: '/operation-finale', libelle: 'Opération finale' },
   { to: '/actualites', libelle: 'Actualités' },
   { to: '/participer', libelle: 'Joueurs' },
@@ -80,6 +80,7 @@ export default function Layout() {
               <button className="bouton-icone" onClick={() => setMenu(false)} aria-label="Fermer le menu"><X size={18} /></button>
             </div>
             <NavLink to="/" end>Accueil</NavLink>
+            <NavLink to="/decouvrir">Je découvre le projet</NavLink>
             {NAVIGATION.map((n) => <NavLink key={n.to} to={n.to}>{n.libelle}</NavLink>)}
             <NavLink to="/faq">FAQ</NavLink>
             <NavLink to="/recherche">Recherche</NavLink>
@@ -105,6 +106,7 @@ export default function Layout() {
                   <li><Link to="/decouvrir">Je découvre le projet</Link></li>
                   <li><Link to="/histoire">L'histoire</Link></li>
                   <li><Link to="/personnages">Personnages</Link></li>
+                  <li><Link to="/enlevement">L'enlèvement</Link></li>
                   <li><Link to="/faq">FAQ</Link></li>
                 </ul>
               </div>

@@ -4,6 +4,7 @@ import { getCommuniques, getLore, getPersonnages, getPhases, useDonnees } from '
 import { Chargement, PageTitre } from '../components/ui';
 import { SERVICES } from '../data/services';
 import { FAQ } from '../data/editorial';
+import contenu from '../data/contenu.json';
 
 interface Doc { type: string; titre: string; texte: string; lien: string }
 
@@ -27,6 +28,7 @@ export default function Recherche() {
       ...pe.map((p) => ({ type: 'Personnage', titre: p.nom, texte: [p.titre, p.role_scenario, p.description].join(' '), lien: '/personnages' })),
       ...co.map((c) => ({ type: 'Actualité', titre: c.titre, texte: [c.chapo, c.contenu].join(' '), lien: `/actualites/${c.id}` })),
       ...SERVICES.map((s) => ({ type: 'Acteur', titre: s.nom, texte: [s.presentation, ...s.responsabilites, ...s.missionsCampagne, ...s.missionsCrise].join(' '), lien: `/acteurs/${s.slug}` })),
+      { type: 'Dossier', titre: "L'enlèvement du Dr Alexandre Vasseur", texte: [contenu.enlevement.resume, ...contenu.enlevement.deroule.map((d) => d.titre + ' ' + d.detail)].join(' '), lien: '/enlevement' },
       ...FAQ.map((f) => ({ type: 'FAQ', titre: f.q, texte: f.r, lien: '/faq' })),
     ];
     return docs;
