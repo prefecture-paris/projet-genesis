@@ -8,6 +8,7 @@ import Acteurs, { FicheActeur } from './pages/Acteurs';
 import Phases from './pages/Phases';
 import Personnages from './pages/Personnages';
 import Enlevement from './pages/Enlevement';
+import Admin from './pages/Admin';
 import Participer from './pages/Participer';
 import OperationFinale from './pages/OperationFinale';
 import Actualites, { Article } from './pages/Actualites';
@@ -29,6 +30,8 @@ export default function App() {
               <Route path="phases" element={<Phases />} />
               <Route path="phases/:numero" element={<Phases />} />
               <Route path="personnages" element={<Personnages />} />
+              {/* Page d'administration non référencée dans le menu */}
+              <Route path="gestion" element={<Admin />} />
               <Route path="enlevement" element={<Enlevement />} />
               <Route path="participer" element={<Participer />} />
               <Route path="operation-finale" element={<OperationFinale />} />

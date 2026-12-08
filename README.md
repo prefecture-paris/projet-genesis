@@ -5,7 +5,7 @@ Fiction interactive : tous les événements, organisations, incidents et risques
 
 **Adresse :** https://prefecture-paris.github.io/projet-genesis/
 
-Le site est 100 % statique : aucune base de données, aucun compte, rien à paramétrer.
+Le site est statique. Une base Supabase (facultative) permet de gérer le contenu en direct depuis une page d'administration cachée ; sans elle, le site affiche `src/data/contenu.json`.
 
 ## ⚠️ À savoir
 
@@ -41,6 +41,33 @@ Tout le contenu se trouve dans `src/data/` et se modifie directement sur GitHub 
 
 Après chaque modification, le site se republie automatiquement en une à deux minutes (onglet *Actions* du dépôt).
 Attention à la syntaxe JSON : guillemets droits `"`, virgules entre les éléments. Si la publication échoue, l'onglet *Actions* indique l'erreur.
+
+## Base de données et administration
+
+Page d'administration (non référencée dans le menu) : **https://prefecture-paris.github.io/projet-genesis/#/gestion**
+
+Elle permet de gérer en direct les phases (statut en un clic), les événements (« Terminé » en un clic), les communiqués (avec publication programmée), les personnages et l'histoire, et affiche le journal des modifications.
+L'adresse cachée n'est pas une protection : ce sont la connexion et les règles de la base (`supabase/schema.sql`) qui empêchent toute modification par quelqu'un qui n'est pas administrateur.
+
+### Mise en service (une seule fois)
+
+1. Supabase › **SQL Editor** › *New query* : coller tout le contenu de `supabase/installation.sql` et cliquer sur *Run*.
+   Cela crée les tables, les règles de sécurité et importe le contenu actuel du site.
+2. Supabase › **Authentication › Users** › *Add user* : créer le compte de chaque administrateur (e-mail + mot de passe, cocher *Auto Confirm User*).
+3. Dans le SQL Editor, autoriser chaque compte :
+   ```sql
+   insert into public.admins (user_id, pseudo)
+   select id, 'Pseudo' from auth.users where email = 'adresse@exemple.fr';
+   ```
+4. Conseillé : Supabase › **Authentication › Sign In / Providers** › désactiver *Allow new users to sign up*.
+
+La configuration de connexion est dans `public/config.js` (URL du projet et clé **publishable**, publique par conception).
+Ne jamais y mettre la clé **secret / service_role**.
+
+Une fois la base en place, c'est elle qui fait foi : `src/data/contenu.json` ne sert plus que de secours si la base ne répond pas
+(la FAQ, les fiches des acteurs, la page Opération finale et le dossier de l'enlèvement restent dans `src/data/`).
+
+Tests des règles de sécurité : `npm test` (PostgreSQL embarqué, simule visiteur, compte non admin et admin).
 
 ## Publication
 
